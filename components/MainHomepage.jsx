@@ -29,7 +29,7 @@ export default function MainHomepage() {
     };
 
     const openResume = () => {
-        window.open("https://drive.google.com/file/d/1yg7g3jnlDp_IrkwtVhv3Sbxs-OWagKDX/view?usp=drive_link", "_blank");
+        window.open("https://docs.google.com/document/d/15A6daggoTGh_78oXIQbm0J6vUz53Pt0WNM01Og__1t8/edit?usp=sharing", "_blank");
     };
 
     const textList = [
@@ -67,7 +67,7 @@ export default function MainHomepage() {
         { name: "Home", href: "/" },
         { name: "Projects", href: "/projects" },
         { name: "Contact", href: "/contacts" },
-        { name: "UI/UX Store", href: "/store" }
+        // { name: "UI/UX Store", href: "/store" }
     ];
 
     useEffect(() => {
@@ -180,7 +180,7 @@ export default function MainHomepage() {
                 </div>
 
                 {/* Menu Container */}
-                <div className="absolute top-1 right-0.5 lg:top-3 lg:right-3 flex items-center space-x-12 z-30 menu-container">
+                <div className="absolute top-1 right-0.5 lg:top-3 lg:right-3 flex items-center z-30 menu-container">
                     <button
                         onClick={() => setIsMenu(!isMenu)}
                         className="p-2 hover:bg-white/10 cursor-pointer rounded-lg transition-colors duration-200"

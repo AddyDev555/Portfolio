@@ -70,7 +70,7 @@ export default function ProjectsContainer() {
         { name: "Home", href: "/" },
         { name: "Projects", href: "/projects" },
         { name: "Contact", href: "/contacts" },
-        { name: "UI/UX Store", href: "/store" }
+        // { name: "UI/UX Store", href: "/store" }
     ];
 
     const formatDate = (dateString) => {
@@ -276,7 +276,7 @@ export default function ProjectsContainer() {
     );
 
     return (
-        <div className='relative h-[100vh] w-full overflow-scroll bg-gradient-to-br from-gray-900 via-gray-800 to-black'>
+        <div className='relative h-[100vh] w-full overflow-scroll'>
             <div className="w-full p-4">
                 {/* Projects Header with View Toggle */}
                 <div className="w-[96%] flex items-center justify-between border-b border-gray-700 pb-2 mb-2">
@@ -366,7 +366,7 @@ export default function ProjectsContainer() {
                 </div>
 
                 {/* Menu Container */}
-                <div className="fixed top-6 right-11 flex items-center space-x-12 z-30 menu-container">
+                <div className="absolute top-1 right-0.5 lg:top-3 lg:right-3 flex items-center z-30 menu-container">
                     <button
                         onClick={() => setIsMenu(!isMenu)}
                         className="p-3 hover:bg-white/10 cursor-pointer rounded-xl transition-colors duration-200 backdrop-blur-sm bg-black/20 border border-gray-700/50"
