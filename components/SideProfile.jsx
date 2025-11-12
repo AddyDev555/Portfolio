@@ -1,3 +1,4 @@
+"use client";
 import React from 'react'
 import Image from 'next/image'
 import { Poppins } from 'next/font/google';
@@ -11,6 +12,8 @@ import {
     Mail,
 } from 'lucide-react';
 import SocialMedia from './UI/SocialMedia';
+import { Star } from "lucide-react"
+
 
 const poppins = Poppins({
     subsets: ['latin'],
@@ -19,6 +22,8 @@ const poppins = Poppins({
 });
 
 export default function SideProfile({ className = "" }) {
+    const [rating, setRating] = React.useState(0);
+
     const profession = [
         { id: 1, label: "Full Stack Developer" },
         { id: 2, label: "Data Scientist Enthusiast" },
@@ -46,6 +51,17 @@ export default function SideProfile({ className = "" }) {
         },
     ];
 
+    const addRating = () => {
+        setRating(rating + 1);
+    }
+
+    React.useEffect(() => {
+        fetch("/data.json")
+            .then((res) => res.json())
+            .then((data) => setRating(data.rating))
+            .catch((err) => console.error("Error loading rating:", err));
+    }, []);
+
     return (
         <div className={`${poppins.className} ${className} hidden lg:block w-[28%] h-screen bg-gradient-to-b from-[#1f1f2e] to-[#1a1a26] shadow-2xl border-r border-gray-700/30`}>            {/* Profile Header */}
             <div className="h-[60vh] bg-gradient-to-br from-[#2a2a3e] to-[#1f1f2e] px-6 py-8 flex items-center flex-col relative overflow-hidden">
@@ -61,6 +77,9 @@ export default function SideProfile({ className = "" }) {
                         height={130}
                         className="rounded-full relative z-10 border-4 border-white/10 shadow-xl hover:scale-105 transition-transform duration-300"
                     />
+                    <button onClick={() => addRating()} className="z-1000 cursor-pointer absolute bottom-1 right-2 bg-yellow-400 text-white rounded-full p-1 shadow-md hover:bg-yellow-500 transition-colors duration-200">
+                        <Star size={20} />
+                    </button>
                 </div>
 
                 <div className="text-center mt-2 space-y-2">

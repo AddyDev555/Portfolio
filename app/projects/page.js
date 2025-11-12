@@ -10,7 +10,7 @@ export const metadata = {
 export default function page() {
     return (
         <div className="p-4 flex">
-            <SideProfile className="sticky top-0" />
+            {/* <SideProfile className="sticky top-0" /> */}
             <ProjectsContainer />
         </div>
     )

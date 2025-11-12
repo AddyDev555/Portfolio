@@ -70,7 +70,7 @@ export default function ProjectsContainer() {
         { name: "Home", href: "/" },
         { name: "Projects", href: "/projects" },
         { name: "Contact", href: "/contacts" },
-        // { name: "UI/UX Store", href: "/store" }
+        { name: "Blogs", href: "/blogs" }
     ];
 
     const formatDate = (dateString) => {
@@ -276,7 +276,7 @@ export default function ProjectsContainer() {
     );
 
     return (
-        <div className='relative h-[100vh] w-full overflow-scroll'>
+        <div className='relative h-[100vh] w-full overflow-scroll border border-[#252536]'>
             <div className="w-full p-4">
                 {/* Projects Header with View Toggle */}
                 <div className="w-[96%] flex items-center justify-between border-b border-gray-700 pb-2 mb-2">

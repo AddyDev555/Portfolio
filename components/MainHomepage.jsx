@@ -67,7 +67,7 @@ export default function MainHomepage() {
         { name: "Home", href: "/" },
         { name: "Projects", href: "/projects" },
         { name: "Contact", href: "/contacts" },
-        // { name: "UI/UX Store", href: "/store" }
+        { name: "Blogs", href: "/blogs" }
     ];
 
     useEffect(() => {
