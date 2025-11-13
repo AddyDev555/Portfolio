@@ -45,7 +45,7 @@ export default function BlogsPage() {
     useEffect(() => {
         const fetchBlogs = async () => {
             try {
-                const response = await fetch("https://adiverse.pythonanywhere.com/api/blogs"); // change to your hosted URL if needed
+                const response = await fetch("https://adiverse.pythonanywhere.com/api/blogs");
                 const data = await response.json();
 
                 if (data.success) {
@@ -168,7 +168,7 @@ export default function BlogsPage() {
 
                                         {/* Read More */}
                                         <Link
-                                            href="#"
+                                            href={`/blogs/${post.id}`}
                                             className="flex items-center justify-center gap-2 px-2 py-2 bg-yellow-500 hover:bg-yellow-600 text-black font-medium rounded-lg transition-colors duration-200"
                                         >
                                             <ExternalLink size={16} />
